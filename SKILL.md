@@ -4,7 +4,7 @@ description: Transform competitive relationships into partnership opportunities,
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4643
+  version: 1.0.4644
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - partnership-ecosystem-strategy
